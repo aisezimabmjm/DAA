@@ -13,12 +13,7 @@ At each step, I compare the target `val` with the current node's value:
 
 ### Written Tracing
 **Example:** Tree `[4, 2, 7, 1, 3]`, `val = 2`
-```text
-      4
-     / \
-    2   7
-   / \
-  1   3
+
 Challenges Faced
 At first, I considered copying subarrays with Arrays.copyOfRange() for every recursive call, which would waste memory and time. Switching to left and right index boundaries avoided extra array allocations. I also used left + (right - left) / 2 instead of (left + right) / 2 to avoid potential integer overflow.
 3. Complexity
